@@ -1,0 +1,66 @@
+# ClipVault
+
+> ClipVault is a free, open-source video downloader for Windows, macOS and Linux that saves videos and audio from YouTube, TikTok, Instagram and 1,000+ other sites in up to 8K or as MP3.
+
+ClipVault is a desktop app built on the community-maintained yt-dlp engine and a bundled FFmpeg. It watches the clipboard: copy a video link in a browser or messenger and the video appears with its title, thumbnail and every available quality and size. One click starts the download.
+
+It is for people who want to save videos, music, podcasts, streams and playlists to their own PC without ad-filled websites, bundled installers or a paid tier. It downloads single videos, whole playlists, channels and profiles, keeps HDR and 60 fps, removes the TikTok watermark and extracts audio with cover art and ID3 tags.
+
+Everything runs on your PC. There are no ads, no bundled software, no account, no telemetry and no download limits. The yt-dlp engine and FFmpeg are bundled and update automatically when sites change.
+
+ClipVault is intended for content you own, public-domain or permissively licensed content, or content you have permission to download. It does not endorse piracy and is not affiliated with YouTube, Google, TikTok, ByteDance, Meta, X, Twitch or any other platform.
+
+## Key facts
+
+- Price: free; no premium tier, no daily limits, no watermark on your files
+- License: MIT (open source)
+- Platforms: Windows 10/11 (x64, ARM64), macOS 12+ (Apple Silicon and Intel), Linux (x64, ARM64)
+- Install: installer .exe, portable .zip, winget `ClipVault.ClipVault`, Scoop, Chocolatey, Homebrew cask `clipvault`, AppImage, .deb, .rpm, Flatpak, AUR `clipvault-bin`
+- Offline/privacy: runs locally; no ads, no bundled software, no account, no telemetry
+- Requirements: 64-bit OS, 4 GB RAM, ~150 MB disk
+- Engine: yt-dlp-based, with bundled FFmpeg; both update automatically
+- Version: 1.0.0; releases are built by GitHub Actions and ship with SHA-256 checksums
+- Built with: Tauri 2, Rust, React, TypeScript, yt-dlp, FFmpeg
+
+## Features
+
+- Paste-and-go: clipboard link detection with title, thumbnail, qualities and sizes
+- 1,000+ sites: YouTube (videos, Shorts, Music, live replays), TikTok, Instagram, X / Twitter, Twitch, VK, Reddit, Vimeo, SoundCloud, Facebook, Bilibili and more
+- Up to 8K (4320p), 4K, 1440p, HDR10, 60 fps; AV1, VP9, H.264 or HEVC in MP4, MKV or WEBM
+- TikTok downloads without watermark
+- Playlists, channels and profiles in bulk, skipping files you already have
+- Subscriptions: new uploads from followed channels download in the background
+- YouTube to MP3 320 kbps, FLAC, M4A, OPUS or WAV with embedded cover art and ID3 tags; chapter splitting; loudness normalization
+- Smart Trim: download only a section of a video, with on-device chapter and highlight detection
+- Subtitles: SRT/VTT download, auto-translate, burn-in
+- Up to 16 parallel connections per file, pause/resume, auto-retry, speed limit
+- Browser extension for Chrome, Firefox, Edge, Brave and Opera
+- Built-in converter for MP4, MKV, WEBM, MOV, GIF, MP3 and more
+- Command line: `clipvault get <url> --quality 2160p`, `--audio mp3 --bitrate 320`, `--from 03:12 --to 05:48`
+
+## Common questions
+
+- Is ClipVault really free? — Yes. It is MIT-licensed with no premium tier, no ads, no tracking and no download limits.
+- How do I download YouTube videos in 4K or 8K for free? — Copy the link, open ClipVault, select 2160p (4K) or 4320p (8K) and click Download; the video and audio streams are merged without re-encoding.
+- How do I download TikTok videos without the watermark? — Copy the TikTok share link; ClipVault downloads the original watermark-free version by default.
+- How do I convert a YouTube video to MP3 with cover art? — Choose Audio → MP3 320 kbps; cover art and ID3 tags are embedded by default.
+- Can I download a whole YouTube playlist or channel at once? — Yes. Paste the playlist or channel URL and click Download all; there is no limit on the number of videos.
+- Can I download only part of a video? — Yes. Smart Trim downloads only the range you select or a detected highlight.
+- How do I download Instagram Reels and Stories? — Copy the link; for Stories and private accounts you follow, enable Settings → Cookies from browser.
+- Is ClipVault safe? — It contains no adware, bundled software or telemetry, is open source and built publicly by GitHub Actions, and every release has SHA-256 checksums.
+- Does ClipVault work on Mac and Linux? — Yes. Native macOS (Apple Silicon and Intel) and Linux (AppImage, deb, rpm, Flatpak, AUR) builds ship with every release.
+- Is it legal to download videos from YouTube and TikTok? — It depends on your country and the content; your own, Creative Commons, public-domain or permitted content is generally fine, copyrighted material may not be.
+
+## Alternatives it is compared with
+
+- 4K Video Downloader, YTD Video Downloader, ClipGrab, JDownloader, and online sites such as SnapTik and SaveFrom (comparison table in the README)
+
+## Links
+
+- [README](https://github.com/quakeraikagearm/clipvault-video-downloader#readme): full documentation, comparison table and FAQ
+- [Download](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest): latest release for Windows, macOS and Linux
+- [README (Spanish)](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/blob/main/README.es.md): Spanish translation
+- [README (Arabic)](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/blob/main/README.ar.md): Arabic translation
+- [README (Hindi)](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/blob/main/README.hi.md): Hindi translation
+- [README (Simplified Chinese)](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/blob/main/README.zh-CN.md): Simplified Chinese translation
+- [README (Thai)](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/blob/main/README.th.md): Thai translation
