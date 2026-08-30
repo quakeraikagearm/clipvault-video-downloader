@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="ClipVault — free 4K video downloader for YouTube, TikTok, Instagram and 1000+ sites">
+  <style>
+    .f { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .m { font-family: ui-monospace, 'Cascadia Mono', 'SF Mono', Consolas, Menlo, monospace; }
+    .wipe { animation: wipe 6s steps(30, end) infinite; }
+    @keyframes wipe { 0% { transform: translateX(0) } 30%, 100% { transform: translateX(244px) } }
+    .det { animation: det 6s linear infinite; }
+    @keyframes det { 0%, 32% { opacity: 0 } 36%, 100% { opacity: 1 } }
+    .bar { transform-box: fill-box; transform-origin: left center; }
+    .b1 { animation: b1 6s cubic-bezier(.5,0,.3,1) infinite; }
+    .b2 { animation: b2 6s cubic-bezier(.5,0,.3,1) infinite; }
+    .b3 { animation: b3 6s cubic-bezier(.5,0,.3,1) infinite; }
+    @keyframes b1 { 0%, 38% { transform: scaleX(.001) } 70%, 100% { transform: scaleX(1) } }
+    @keyframes b2 { 0%, 44% { transform: scaleX(.001) } 86%, 100% { transform: scaleX(.72) } }
+    @keyframes b3 { 0%, 50% { transform: scaleX(.001) } 92%, 100% { transform: scaleX(.38) } }
+    .blink { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0 } }
+  </style>
+  <rect x=".5" y=".5" width="1279" height="419" rx="12" fill="#0d0d0c" stroke="#2e2e2a"/>
+
+  <!-- left: brand + claim -->
+  <g transform="translate(64 70)">
+    <rect width="34" height="34" rx="8" fill="#f5cf3d"/>
+    <g fill="none" stroke="#1a1400" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8v13M11.5 15.5 17 21l5.5-5.5M10 26h14"/></g>
+    <text x="48" y="24" class="f" font-size="22" font-weight="600" fill="#f1efe8">ClipVault</text>
+  </g>
+  <text x="64" y="176" class="f" font-size="46" font-weight="600" letter-spacing="-1.4" fill="#f1efe8">Download any video.</text>
+  <text x="64" y="232" class="f" font-size="46" font-weight="600" letter-spacing="-1.4" fill="#9b988f">From 1,000+ sites.</text>
+  <text x="64" y="290" class="m" font-size="15" fill="#9b988f">YouTube · TikTok · Instagram · X · Twitch · Vimeo</text>
+  <text x="64" y="350" class="m" font-size="13" fill="#625f58">free · open source · Windows / macOS / Linux</text>
+
+  <!-- right: mini app -->
+  <g transform="translate(660 58)">
+    <rect x=".5" y=".5" width="555" height="303" rx="10" fill="#131312" stroke="#2e2e2a"/>
+    <!-- command bar -->
+    <rect x="16.5" y="16.5" width="523" height="46" rx="8" fill="#0d0d0c" stroke="#2e2e2a"/>
+    <g fill="none" stroke="#625f58" stroke-width="1.6" stroke-linecap="round"><path d="M36 42a4 4 0 0 0 6 .4l2.4-2.4a4 4 0 0 0-5.6-5.6l-1.4 1.4"/><path d="M39.2 37.6a4 4 0 0 0-6-.4l-2.4 2.4a4 4 0 0 0 5.6 5.6l1.4-1.4"/></g>
+    <text x="56" y="44" class="m" font-size="13.5" fill="#f1efe8">youtube.com/watch?v=aurora-8k</text>
+    <clipPath id="cb"><rect x="17" y="17" width="522" height="45" rx="7"/></clipPath>
+    <g clip-path="url(#cb)"><g class="wipe">
+      <rect x="54" y="26" width="370" height="28" fill="#0d0d0c"/>
+      <rect x="54" y="30" width="1.6" height="18" fill="#f5cf3d" class="blink"/>
+    </g></g>
+    <g class="det"><rect x="418" y="23" width="114" height="32" rx="6" fill="#f5cf3d"/>
+      <text x="475" y="44" class="f" font-size="13" font-weight="600" fill="#1a1400" text-anchor="middle">Download</text></g>
+    <!-- rows -->
+    <g class="f" font-size="13" fill="#f1efe8">
+      <g transform="translate(16 86)">
+        <rect width="523" height="1" fill="#22221f"/>
+        <rect x="0" y="18" width="64" height="36" rx="4" fill="#10171a"/><path d="M0 40c14-10 26-2 38-8s20-6 26-4v26H0z" fill="#22403c" transform="translate(0 0)"/>
+        <text x="80" y="33">Aurora Borealis in 8K HDR</text>
+        <text x="80" y="51" class="m" font-size="11.5" fill="#625f58">2160p60 · AV1 · 2.1 GB</text>
+        <rect x="363" y="33" width="160" height="3" rx="1.5" fill="#2e2e2a"/>
+        <rect x="363" y="33" width="160" height="3" rx="1.5" fill="#f5cf3d" class="bar b1"/>
+      </g>
+      <g transform="translate(16 158)">
+        <rect width="523" height="1" fill="#22221f"/>
+        <rect x="0" y="18" width="64" height="36" rx="4" fill="#17141a"/><g fill="#0c0b0d"><rect x="6" y="30" width="10" height="24"/><rect x="20" y="24" width="8" height="30"/><rect x="34" y="32" width="12" height="22"/><rect x="50" y="26" width="9" height="28"/></g>
+        <text x="80" y="33">Night Drive — Synthwave Mix</text>
+        <text x="80" y="51" class="m" font-size="11.5" fill="#625f58">playlist · 24 videos</text>
+        <rect x="363" y="33" width="160" height="3" rx="1.5" fill="#2e2e2a"/>
+        <rect x="363" y="33" width="160" height="3" rx="1.5" fill="#f5cf3d" class="bar b2"/>
+      </g>
+      <g transform="translate(16 230)">
+        <rect width="523" height="1" fill="#22221f"/>
+        <rect x="0" y="18" width="64" height="36" rx="4" fill="#1a1714"/><rect x="27" y="22" width="10" height="18" rx="5" fill="#3b352c"/><path d="M23 36a9 9 0 0 0 18 0M32 45v5" stroke="#4a4336" stroke-width="2" fill="none"/>
+        <text x="80" y="33">Deep Work Podcast #142</text>
+        <text x="80" y="51" class="m" font-size="11.5" fill="#625f58">MP3 · 320 kbps · cover art</text>
+        <rect x="363" y="33" width="160" height="3" rx="1.5" fill="#2e2e2a"/>
+        <rect x="363" y="33" width="160" height="3" rx="1.5" fill="#f1efe8" class="bar b3"/>
+      </g>
+    </g>
+  </g>
+</svg>

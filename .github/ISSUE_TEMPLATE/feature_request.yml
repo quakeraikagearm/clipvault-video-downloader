@@ -1,0 +1,28 @@
+name: 💡 Feature request
+description: Suggest a new feature, site or improvement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      placeholder: "I often need to … but currently I have to …"
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: How would you like it to work? Mockups welcome.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: [Download screen, Queue, Library, Smart Trim, Subscriptions, Audio / MP3, Subtitles, Browser extension, Converter, New site support, Other]
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives you've considered

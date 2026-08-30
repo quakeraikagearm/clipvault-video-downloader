@@ -1,0 +1,58 @@
+name: 🐛 Bug report
+description: A download fails, the app crashes or something looks wrong
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug! Before submitting, please try **Settings → Update engine** — most "site stopped working" issues are fixed by the latest engine.
+  - type: input
+    id: url
+    attributes:
+      label: Link that fails
+      description: Public link only. Remove any personal tokens from the URL.
+      placeholder: https://www.youtube.com/watch?v=...
+  - type: dropdown
+    id: site
+    attributes:
+      label: Site
+      options: [YouTube, TikTok, Instagram, X / Twitter, Twitch, VK, Reddit, Vimeo, SoundCloud, Facebook, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: ClipVault version
+      placeholder: "1.0.0 (engine 2026.11.18)"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options: [Windows 11, Windows 10, macOS (Apple Silicon), macOS (Intel), Linux]
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: Settings → Diagnostics → Copy log
+      render: shell
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched existing issues and this is not a duplicate.
+          required: true
+        - label: I have the right to download this content.
+          required: true
