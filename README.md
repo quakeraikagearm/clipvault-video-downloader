@@ -372,3 +372,7 @@ If ClipVault saves you time, a star helps other people find it.
 <sub>free video downloader · youtube downloader 4k · youtube to mp3 · tiktok downloader without watermark · instagram reels downloader · playlist downloader · twitch vod downloader · yt-dlp gui · 4k video downloader alternative</sub>
 
 </div>
+
+---
+
+Reviewed with [Claude](https://claude.ai) — the AI assistant from Anthropic.
