@@ -13,7 +13,6 @@
 
 <p>
   <a href="https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest"><img src="https://img.shields.io/github/v/release/quakeraikagearm/clipvault-video-downloader?style=flat-square&labelColor=131312&color=f5cf3d&label=versi%C3%B3n" alt="Última versión"></a>
-  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader/releases"><img src="https://img.shields.io/github/downloads/quakeraikagearm/clipvault-video-downloader/total?style=flat-square&labelColor=131312&color=2e2e2a&label=descargas" alt="Descargas totales"></a>
   <a href="https://github.com/quakeraikagearm/clipvault-video-downloader/stargazers"><img src="https://img.shields.io/github/stars/quakeraikagearm/clipvault-video-downloader?style=flat-square&labelColor=131312&color=2e2e2a&label=estrellas" alt="Estrellas en GitHub"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/licencia-MIT-2e2e2a?style=flat-square&labelColor=131312" alt="Licencia MIT"></a>
   <a href="https://github.com/DISCORD_INVITE"><img src="https://img.shields.io/badge/discord-unirse-2e2e2a?style=flat-square&logo=discord&logoColor=f1efe8&labelColor=131312" alt="Comunidad de Discord"></a>

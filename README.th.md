@@ -13,7 +13,6 @@
 
 <p>
   <a href="https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest"><img src="https://img.shields.io/github/v/release/quakeraikagearm/clipvault-video-downloader?style=flat-square&labelColor=131312&color=f5cf3d&label=release" alt="เวอร์ชันล่าสุด"></a>
-  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader/releases"><img src="https://img.shields.io/github/downloads/quakeraikagearm/clipvault-video-downloader/total?style=flat-square&labelColor=131312&color=2e2e2a" alt="ยอดดาวน์โหลดทั้งหมด"></a>
   <a href="https://github.com/quakeraikagearm/clipvault-video-downloader/stargazers"><img src="https://img.shields.io/github/stars/quakeraikagearm/clipvault-video-downloader?style=flat-square&labelColor=131312&color=2e2e2a" alt="จำนวนดาวบน GitHub"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-2e2e2a?style=flat-square&labelColor=131312" alt="สัญญาอนุญาต MIT"></a>
   <a href="https://github.com/DISCORD_INVITE"><img src="https://img.shields.io/badge/discord-join-2e2e2a?style=flat-square&logo=discord&logoColor=f1efe8&labelColor=131312" alt="คอมมูนิตี้ Discord"></a>
