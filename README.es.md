@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest">
+<a href="https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest">
   <img src="assets/banner.svg" width="100%" alt="ClipVault — descargador de videos 4K gratis para YouTube, TikTok, Instagram y más de 1000 sitios">
 </a>
 
@@ -12,17 +12,17 @@
 </p>
 
 <p>
-  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest"><img src="https://img.shields.io/github/v/release/quakeraikagearm/clipvault-video-downloader?style=flat-square&labelColor=131312&color=f5cf3d&label=versi%C3%B3n" alt="Última versión"></a>
-  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases"><img src="https://img.shields.io/github/downloads/quakeraikagearm/clipvault-video-downloader-video-downloader/total?style=flat-square&labelColor=131312&color=2e2e2a&label=descargas" alt="Descargas totales"></a>
-  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/stargazers"><img src="https://img.shields.io/github/stars/quakeraikagearm/clipvault-video-downloader?style=flat-square&labelColor=131312&color=2e2e2a&label=estrellas" alt="Estrellas en GitHub"></a>
+  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest"><img src="https://img.shields.io/github/v/release/quakeraikagearm/clipvault-video-downloader?style=flat-square&labelColor=131312&color=f5cf3d&label=versi%C3%B3n" alt="Última versión"></a>
+  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader/releases"><img src="https://img.shields.io/github/downloads/quakeraikagearm/clipvault-video-downloader/total?style=flat-square&labelColor=131312&color=2e2e2a&label=descargas" alt="Descargas totales"></a>
+  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader/stargazers"><img src="https://img.shields.io/github/stars/quakeraikagearm/clipvault-video-downloader?style=flat-square&labelColor=131312&color=2e2e2a&label=estrellas" alt="Estrellas en GitHub"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/licencia-MIT-2e2e2a?style=flat-square&labelColor=131312" alt="Licencia MIT"></a>
   <a href="https://github.com/DISCORD_INVITE"><img src="https://img.shields.io/badge/discord-unirse-2e2e2a?style=flat-square&logo=discord&logoColor=f1efe8&labelColor=131312" alt="Comunidad de Discord"></a>
 </p>
 
 <p>
-  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest/download/clipvault-video-downloader.zip"><img src="https://img.shields.io/badge/Descargar_para-Windows-f5cf3d?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzFhMTQwMCIgZD0iTTMgNS4yIDEwLjQgNHY3LjNIM3pNMTEuNCAzLjkgMjEgMi41djguOGgtOS42ek0zIDEyLjdoNy40VjIwTDMgMTguOHpNMTEuNCAxMi43SDIxdjguOGwtOS42LTEuNHoiLz48L3N2Zz4=&labelColor=f5cf3d" height="36" alt="Descargar ClipVault para Windows"></a>
-  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest/download/clipvault-video-downloader.zip"><img src="https://img.shields.io/badge/Descargar_para-macOS-2e2e2a?style=for-the-badge&logo=apple&logoColor=f1efe8&labelColor=131312" height="36" alt="Descargar ClipVault para macOS"></a>
-  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest/download/clipvault-video-downloader.zip"><img src="https://img.shields.io/badge/Descargar_para-Linux-2e2e2a?style=for-the-badge&logo=linux&logoColor=f1efe8&labelColor=131312" height="36" alt="Descargar ClipVault para Linux"></a>
+  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest/download/clipvault-video-downloader.zip"><img src="https://img.shields.io/badge/Descargar_para-Windows-f5cf3d?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzFhMTQwMCIgZD0iTTMgNS4yIDEwLjQgNHY3LjNIM3pNMTEuNCAzLjkgMjEgMi41djguOGgtOS42ek0zIDEyLjdoNy40VjIwTDMgMTguOHpNMTEuNCAxMi43SDIxdjguOGwtOS42LTEuNHoiLz48L3N2Zz4=&labelColor=f5cf3d" height="36" alt="Descargar ClipVault para Windows"></a>
+  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest/download/clipvault-video-downloader.zip"><img src="https://img.shields.io/badge/Descargar_para-macOS-2e2e2a?style=for-the-badge&logo=apple&logoColor=f1efe8&labelColor=131312" height="36" alt="Descargar ClipVault para macOS"></a>
+  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest/download/clipvault-video-downloader.zip"><img src="https://img.shields.io/badge/Descargar_para-Linux-2e2e2a?style=for-the-badge&logo=linux&logoColor=f1efe8&labelColor=131312" height="36" alt="Descargar ClipVault para Linux"></a>
 </p>
 
 <p>
@@ -182,9 +182,9 @@ Convierte archivos locales entre MP4, MKV, WEBM, MOV, GIF, MP3 y más sin softwa
 
 | Plataforma | Instalador | Portable / otros | Gestor de paquetes |
 |---|---|---|---|
-| **Windows 10/11** (x64, ARM64) | [`clipvault-video-downloader.zip`](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest) | [`.zip` portable](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest) | `winget install ClipVault.ClipVault` · `scoop install clipvault` · `choco install clipvault` |
-| **macOS 12+** (Apple Silicon e Intel) | [`clipvault-video-downloader.zip`](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest) | — | `brew install --cask clipvault` |
-| **Linux** (x64, ARM64) | [`.AppImage`](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest) | [`.deb`](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest) · [`.rpm`](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest) | `flatpak install flathub io.github.quakeraikagearm.ClipVault` · `yay -S clipvault-bin` |
+| **Windows 10/11** (x64, ARM64) | [`clipvault-video-downloader.zip`](https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest) | [`.zip` portable](https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest) | `winget install ClipVault.ClipVault` · `scoop install clipvault` · `choco install clipvault` |
+| **macOS 12+** (Apple Silicon e Intel) | [`clipvault-video-downloader.zip`](https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest) | — | `brew install --cask clipvault` |
+| **Linux** (x64, ARM64) | [`.AppImage`](https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest) | [`.deb`](https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest) · [`.rpm`](https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest) | `flatpak install flathub io.github.quakeraikagearm.ClipVault` · `yay -S clipvault-bin` |
 
 **Requisitos del sistema:** sistema operativo de 64 bits, 4 GB de RAM, ~150 MB de disco. FFmpeg y el motor yt-dlp vienen incluidos y se actualizan automáticamente.
 
@@ -305,7 +305,7 @@ ClipVault no contiene malware, adware, software incluido ni telemetría. Es de c
 <details>
 <summary><b>Un sitio dejó de funcionar. ¿Qué hago?</b></summary>
 
-Actualiza el motor: ClipVault actualiza automáticamente su motor basado en yt-dlp, y puedes forzar una actualización en **Settings → Engine**. Los sitios cambian con frecuencia. ¿Sigue sin funcionar? [Abre un issue](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/issues/new/choose) con el enlace.
+Actualiza el motor: ClipVault actualiza automáticamente su motor basado en yt-dlp, y puedes forzar una actualización en **Settings → Engine**. Los sitios cambian con frecuencia. ¿Sigue sin funcionar? [Abre un issue](https://github.com/quakeraikagearm/clipvault-video-downloader/issues/new/choose) con el enlace.
 </details>
 
 <details>
@@ -332,7 +332,7 @@ Depende de tu país y del contenido. Descargar tu propio contenido, videos con l
 - [ ] Exportación para servidores multimedia (metadatos para Plex / Jellyfin)
 - [ ] API de plugins para posprocesamiento personalizado
 
-¿Tienes una idea? [Solicita una función](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/issues/new?template=feature_request.yml).
+¿Tienes una idea? [Solicita una función](https://github.com/quakeraikagearm/clipvault-video-downloader/issues/new?template=feature_request.yml).
 
 ## Hecho con
 
@@ -347,9 +347,9 @@ Depende de tu país y del contenido. Descargar tu propio contenido, videos con l
 
 ## Contribuir
 
-Las pull requests son bienvenidas. Lee [CONTRIBUTING.md](CONTRIBUTING.md) para empezar; los issues para principiantes tienen la etiqueta [`good first issue`](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/labels/good%20first%20issue). Agradecemos especialmente las traducciones.
+Las pull requests son bienvenidas. Lee [CONTRIBUTING.md](CONTRIBUTING.md) para empezar; los issues para principiantes tienen la etiqueta [`good first issue`](https://github.com/quakeraikagearm/clipvault-video-downloader/labels/good%20first%20issue). Agradecemos especialmente las traducciones.
 
-<a href="https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/graphs/contributors"><img src="https://contrib.rocks/image?repo=quakeraikagearm/clipvault-video-downloader" alt="Colaboradores de ClipVault"></a>
+<a href="https://github.com/quakeraikagearm/clipvault-video-downloader/graphs/contributors"><img src="https://contrib.rocks/image?repo=quakeraikagearm/clipvault-video-downloader" alt="Colaboradores de ClipVault"></a>
 
 ### Historial de estrellas
 

@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest">
+<a href="https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest">
   <img src="assets/banner.svg" width="100%" alt="ClipVault：免费 4K 视频下载器，支持 YouTube、TikTok、Instagram 等 1000+ 网站">
 </a>
 
@@ -12,17 +12,17 @@
 </p>
 
 <p>
-  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest"><img src="https://img.shields.io/github/v/release/quakeraikagearm/clipvault-video-downloader?style=flat-square&labelColor=131312&color=f5cf3d&label=release" alt="最新版本"></a>
-  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases"><img src="https://img.shields.io/github/downloads/quakeraikagearm/clipvault-video-downloader-video-downloader/total?style=flat-square&labelColor=131312&color=2e2e2a" alt="总下载量"></a>
-  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/stargazers"><img src="https://img.shields.io/github/stars/quakeraikagearm/clipvault-video-downloader?style=flat-square&labelColor=131312&color=2e2e2a" alt="GitHub Star 数"></a>
+  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest"><img src="https://img.shields.io/github/v/release/quakeraikagearm/clipvault-video-downloader?style=flat-square&labelColor=131312&color=f5cf3d&label=release" alt="最新版本"></a>
+  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader/releases"><img src="https://img.shields.io/github/downloads/quakeraikagearm/clipvault-video-downloader/total?style=flat-square&labelColor=131312&color=2e2e2a" alt="总下载量"></a>
+  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader/stargazers"><img src="https://img.shields.io/github/stars/quakeraikagearm/clipvault-video-downloader?style=flat-square&labelColor=131312&color=2e2e2a" alt="GitHub Star 数"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-2e2e2a?style=flat-square&labelColor=131312" alt="MIT 许可证"></a>
   <a href="https://github.com/DISCORD_INVITE"><img src="https://img.shields.io/badge/discord-join-2e2e2a?style=flat-square&logo=discord&logoColor=f1efe8&labelColor=131312" alt="Discord 社区"></a>
 </p>
 
 <p>
-  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest/download/clipvault-video-downloader.zip"><img src="https://img.shields.io/badge/Download_for-Windows-f5cf3d?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzFhMTQwMCIgZD0iTTMgNS4yIDEwLjQgNHY3LjNIM3pNMTEuNCAzLjkgMjEgMi41djguOGgtOS42ek0zIDEyLjdoNy40VjIwTDMgMTguOHpNMTEuNCAxMi43SDIxdjguOGwtOS42LTEuNHoiLz48L3N2Zz4=&labelColor=f5cf3d" height="36" alt="下载 Windows 版 ClipVault"></a>
-  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest/download/clipvault-video-downloader.zip"><img src="https://img.shields.io/badge/Download_for-macOS-2e2e2a?style=for-the-badge&logo=apple&logoColor=f1efe8&labelColor=131312" height="36" alt="下载 macOS 版 ClipVault"></a>
-  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest/download/clipvault-video-downloader.zip"><img src="https://img.shields.io/badge/Download_for-Linux-2e2e2a?style=for-the-badge&logo=linux&logoColor=f1efe8&labelColor=131312" height="36" alt="下载 Linux 版 ClipVault"></a>
+  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest/download/clipvault-video-downloader.zip"><img src="https://img.shields.io/badge/Download_for-Windows-f5cf3d?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzFhMTQwMCIgZD0iTTMgNS4yIDEwLjQgNHY3LjNIM3pNMTEuNCAzLjkgMjEgMi41djguOGgtOS42ek0zIDEyLjdoNy40VjIwTDMgMTguOHpNMTEuNCAxMi43SDIxdjguOGwtOS42LTEuNHoiLz48L3N2Zz4=&labelColor=f5cf3d" height="36" alt="下载 Windows 版 ClipVault"></a>
+  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest/download/clipvault-video-downloader.zip"><img src="https://img.shields.io/badge/Download_for-macOS-2e2e2a?style=for-the-badge&logo=apple&logoColor=f1efe8&labelColor=131312" height="36" alt="下载 macOS 版 ClipVault"></a>
+  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest/download/clipvault-video-downloader.zip"><img src="https://img.shields.io/badge/Download_for-Linux-2e2e2a?style=for-the-badge&logo=linux&logoColor=f1efe8&labelColor=131312" height="36" alt="下载 Linux 版 ClipVault"></a>
 </p>
 
 <p>
@@ -188,9 +188,9 @@ ClipVault 会**监听剪贴板**。在浏览器或聊天软件里复制链接，
 
 | 平台 | 安装包 | 便携版 / 其他 | 包管理器 |
 |---|---|---|---|
-| **Windows 10/11**（x64、ARM64） | [`clipvault-video-downloader.zip`](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest) | [`.zip` 便携版](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest) | `winget install ClipVault.ClipVault` · `scoop install clipvault` · `choco install clipvault` |
-| **macOS 12+**（Apple Silicon 和 Intel） | [`clipvault-video-downloader.zip`](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest) | — | `brew install --cask clipvault` |
-| **Linux**（x64、ARM64） | [`.AppImage`](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest) | [`.deb`](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest) · [`.rpm`](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest) | `flatpak install flathub io.github.quakeraikagearm.ClipVault` · `yay -S clipvault-bin` |
+| **Windows 10/11**（x64、ARM64） | [`clipvault-video-downloader.zip`](https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest) | [`.zip` 便携版](https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest) | `winget install ClipVault.ClipVault` · `scoop install clipvault` · `choco install clipvault` |
+| **macOS 12+**（Apple Silicon 和 Intel） | [`clipvault-video-downloader.zip`](https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest) | — | `brew install --cask clipvault` |
+| **Linux**（x64、ARM64） | [`.AppImage`](https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest) | [`.deb`](https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest) · [`.rpm`](https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest) | `flatpak install flathub io.github.quakeraikagearm.ClipVault` · `yay -S clipvault-bin` |
 
 **系统要求：** 64 位系统，4 GB 内存，约 150 MB 磁盘空间。FFmpeg 和 yt-dlp 引擎已内置，并会自动更新。
 
@@ -315,7 +315,7 @@ ClipVault 不含恶意软件、广告软件、捆绑软件或遥测。它是开�
 <details>
 <summary><b>某个网站下载不了了，怎么办？</b></summary>
 
-更新引擎：ClipVault 会自动更新基于 yt-dlp 的引擎，你也可以在 **Settings → Engine（设置 → 引擎）** 中强制更新。网站经常改版。还是不行？请附上链接[提交 issue](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/issues/new/choose)。
+更新引擎：ClipVault 会自动更新基于 yt-dlp 的引擎，你也可以在 **Settings → Engine（设置 → 引擎）** 中强制更新。网站经常改版。还是不行？请附上链接[提交 issue](https://github.com/quakeraikagearm/clipvault-video-downloader/issues/new/choose)。
 </details>
 
 <details>
@@ -343,7 +343,7 @@ ClipVault 不含恶意软件、广告软件、捆绑软件或遥测。它是开�
 - [ ] 导出到媒体服务器（Plex / Jellyfin 元数据）
 - [ ] 用于自定义后处理的插件 API
 
-有想法？[提交功能请求](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/issues/new?template=feature_request.yml)。
+有想法？[提交功能请求](https://github.com/quakeraikagearm/clipvault-video-downloader/issues/new?template=feature_request.yml)。
 
 <a id="built-with"></a>
 ## 技术栈
@@ -360,9 +360,9 @@ ClipVault 不含恶意软件、广告软件、捆绑软件或遥测。它是开�
 <a id="contributing"></a>
 ## 参与贡献
 
-欢迎提交 Pull Request。请先阅读 [CONTRIBUTING.md](CONTRIBUTING.md)；适合新手的 issue 都标有 [`good first issue`](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/labels/good%20first%20issue) 标签。我们特别欢迎翻译方面的贡献。
+欢迎提交 Pull Request。请先阅读 [CONTRIBUTING.md](CONTRIBUTING.md)；适合新手的 issue 都标有 [`good first issue`](https://github.com/quakeraikagearm/clipvault-video-downloader/labels/good%20first%20issue) 标签。我们特别欢迎翻译方面的贡献。
 
-<a href="https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/graphs/contributors"><img src="https://contrib.rocks/image?repo=quakeraikagearm/clipvault-video-downloader" alt="ClipVault 贡献者"></a>
+<a href="https://github.com/quakeraikagearm/clipvault-video-downloader/graphs/contributors"><img src="https://contrib.rocks/image?repo=quakeraikagearm/clipvault-video-downloader" alt="ClipVault 贡献者"></a>
 
 ### Star 历史
 

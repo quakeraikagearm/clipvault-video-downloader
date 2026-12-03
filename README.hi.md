@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest">
+<a href="https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest">
   <img src="assets/banner.svg" width="100%" alt="ClipVault — YouTube, TikTok, Instagram और 1000+ साइट्स के लिए फ्री 4K वीडियो डाउनलोडर">
 </a>
 
@@ -12,17 +12,17 @@
 </p>
 
 <p>
-  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest"><img src="https://img.shields.io/github/v/release/quakeraikagearm/clipvault-video-downloader?style=flat-square&labelColor=131312&color=f5cf3d&label=release" alt="लेटेस्ट रिलीज़"></a>
-  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases"><img src="https://img.shields.io/github/downloads/quakeraikagearm/clipvault-video-downloader-video-downloader/total?style=flat-square&labelColor=131312&color=2e2e2a" alt="कुल डाउनलोड"></a>
-  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/stargazers"><img src="https://img.shields.io/github/stars/quakeraikagearm/clipvault-video-downloader?style=flat-square&labelColor=131312&color=2e2e2a" alt="GitHub स्टार्स"></a>
+  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest"><img src="https://img.shields.io/github/v/release/quakeraikagearm/clipvault-video-downloader?style=flat-square&labelColor=131312&color=f5cf3d&label=release" alt="लेटेस्ट रिलीज़"></a>
+  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader/releases"><img src="https://img.shields.io/github/downloads/quakeraikagearm/clipvault-video-downloader/total?style=flat-square&labelColor=131312&color=2e2e2a" alt="कुल डाउनलोड"></a>
+  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader/stargazers"><img src="https://img.shields.io/github/stars/quakeraikagearm/clipvault-video-downloader?style=flat-square&labelColor=131312&color=2e2e2a" alt="GitHub स्टार्स"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-2e2e2a?style=flat-square&labelColor=131312" alt="MIT लाइसेंस"></a>
   <a href="https://github.com/DISCORD_INVITE"><img src="https://img.shields.io/badge/discord-join-2e2e2a?style=flat-square&logo=discord&logoColor=f1efe8&labelColor=131312" alt="Discord कम्युनिटी"></a>
 </p>
 
 <p>
-  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest/download/clipvault-video-downloader.zip"><img src="https://img.shields.io/badge/Download_for-Windows-f5cf3d?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzFhMTQwMCIgZD0iTTMgNS4yIDEwLjQgNHY3LjNIM3pNMTEuNCAzLjkgMjEgMi41djguOGgtOS42ek0zIDEyLjdoNy40VjIwTDMgMTguOHpNMTEuNCAxMi43SDIxdjguOGwtOS42LTEuNHoiLz48L3N2Zz4=&labelColor=f5cf3d" height="36" alt="Windows के लिए ClipVault डाउनलोड करें"></a>
-  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest/download/clipvault-video-downloader.zip"><img src="https://img.shields.io/badge/Download_for-macOS-2e2e2a?style=for-the-badge&logo=apple&logoColor=f1efe8&labelColor=131312" height="36" alt="macOS के लिए ClipVault डाउनलोड करें"></a>
-  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest/download/clipvault-video-downloader.zip"><img src="https://img.shields.io/badge/Download_for-Linux-2e2e2a?style=for-the-badge&logo=linux&logoColor=f1efe8&labelColor=131312" height="36" alt="Linux के लिए ClipVault डाउनलोड करें"></a>
+  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest/download/clipvault-video-downloader.zip"><img src="https://img.shields.io/badge/Download_for-Windows-f5cf3d?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzFhMTQwMCIgZD0iTTMgNS4yIDEwLjQgNHY3LjNIM3pNMTEuNCAzLjkgMjEgMi41djguOGgtOS42ek0zIDEyLjdoNy40VjIwTDMgMTguOHpNMTEuNCAxMi43SDIxdjguOGwtOS42LTEuNHoiLz48L3N2Zz4=&labelColor=f5cf3d" height="36" alt="Windows के लिए ClipVault डाउनलोड करें"></a>
+  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest/download/clipvault-video-downloader.zip"><img src="https://img.shields.io/badge/Download_for-macOS-2e2e2a?style=for-the-badge&logo=apple&logoColor=f1efe8&labelColor=131312" height="36" alt="macOS के लिए ClipVault डाउनलोड करें"></a>
+  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest/download/clipvault-video-downloader.zip"><img src="https://img.shields.io/badge/Download_for-Linux-2e2e2a?style=for-the-badge&logo=linux&logoColor=f1efe8&labelColor=131312" height="36" alt="Linux के लिए ClipVault डाउनलोड करें"></a>
 </p>
 
 <p>
@@ -188,9 +188,9 @@ ClipVault **क्लिपबोर्ड पर नज़र रखता ह�
 
 | प्लेटफ़ॉर्म | इंस्टॉलर | पोर्टेबल / अन्य | पैकेज मैनेजर |
 |---|---|---|---|
-| **Windows 10/11** (x64, ARM64) | [`clipvault-video-downloader.zip`](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest) | [`.zip` पोर्टेबल](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest) | `winget install ClipVault.ClipVault` · `scoop install clipvault` · `choco install clipvault` |
-| **macOS 12+** (Apple Silicon और Intel) | [`clipvault-video-downloader.zip`](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest) | — | `brew install --cask clipvault` |
-| **Linux** (x64, ARM64) | [`.AppImage`](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest) | [`.deb`](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest) · [`.rpm`](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest) | `flatpak install flathub io.github.quakeraikagearm.ClipVault` · `yay -S clipvault-bin` |
+| **Windows 10/11** (x64, ARM64) | [`clipvault-video-downloader.zip`](https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest) | [`.zip` पोर्टेबल](https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest) | `winget install ClipVault.ClipVault` · `scoop install clipvault` · `choco install clipvault` |
+| **macOS 12+** (Apple Silicon और Intel) | [`clipvault-video-downloader.zip`](https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest) | — | `brew install --cask clipvault` |
+| **Linux** (x64, ARM64) | [`.AppImage`](https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest) | [`.deb`](https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest) · [`.rpm`](https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest) | `flatpak install flathub io.github.quakeraikagearm.ClipVault` · `yay -S clipvault-bin` |
 
 **सिस्टम रिक्वायरमेंट:** 64-बिट OS, 4 GB RAM, ~150 MB डिस्क। FFmpeg और yt-dlp इंजन साथ में आते हैं और अपने-आप अपडेट होते हैं।
 
@@ -315,7 +315,7 @@ ClipVault में कोई मैलवेयर, ऐडवेयर, बं�
 <details>
 <summary><b>कोई साइट काम करना बंद कर दे तो क्या करें?</b></summary>
 
-इंजन अपडेट करें: ClipVault अपना yt-dlp पर आधारित इंजन अपने-आप अपडेट करता है, और आप **Settings → Engine** में ज़बरदस्ती अपडेट भी कर सकते हैं। साइट्स अक्सर बदलती रहती हैं। फिर भी नहीं चल रहा? लिंक के साथ [एक issue खोलें](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/issues/new/choose)।
+इंजन अपडेट करें: ClipVault अपना yt-dlp पर आधारित इंजन अपने-आप अपडेट करता है, और आप **Settings → Engine** में ज़बरदस्ती अपडेट भी कर सकते हैं। साइट्स अक्सर बदलती रहती हैं। फिर भी नहीं चल रहा? लिंक के साथ [एक issue खोलें](https://github.com/quakeraikagearm/clipvault-video-downloader/issues/new/choose)।
 </details>
 
 <details>
@@ -343,7 +343,7 @@ ClipVault में कोई मैलवेयर, ऐडवेयर, बं�
 - [ ] मीडिया सर्वर एक्सपोर्ट (Plex / Jellyfin मेटाडेटा)
 - [ ] कस्टम पोस्ट-प्रोसेसिंग के लिए प्लगइन API
 
-कोई आइडिया है? [फ़ीचर रिक्वेस्ट करें](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/issues/new?template=feature_request.yml)।
+कोई आइडिया है? [फ़ीचर रिक्वेस्ट करें](https://github.com/quakeraikagearm/clipvault-video-downloader/issues/new?template=feature_request.yml)।
 
 <a id="built-with"></a>
 ## किससे बना है
@@ -360,9 +360,9 @@ ClipVault में कोई मैलवेयर, ऐडवेयर, बं�
 <a id="contributing"></a>
 ## योगदान करें
 
-Pull request का स्वागत है। शुरू करने के लिए [CONTRIBUTING.md](CONTRIBUTING.md) पढ़ें; नए लोगों के लिए issues पर [`good first issue`](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/labels/good%20first%20issue) लेबल लगा होता है। ट्रांसलेशन में मदद की ख़ास तौर पर सराहना की जाती है।
+Pull request का स्वागत है। शुरू करने के लिए [CONTRIBUTING.md](CONTRIBUTING.md) पढ़ें; नए लोगों के लिए issues पर [`good first issue`](https://github.com/quakeraikagearm/clipvault-video-downloader/labels/good%20first%20issue) लेबल लगा होता है। ट्रांसलेशन में मदद की ख़ास तौर पर सराहना की जाती है।
 
-<a href="https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/graphs/contributors"><img src="https://contrib.rocks/image?repo=quakeraikagearm/clipvault-video-downloader" alt="ClipVault योगदानकर्ता"></a>
+<a href="https://github.com/quakeraikagearm/clipvault-video-downloader/graphs/contributors"><img src="https://contrib.rocks/image?repo=quakeraikagearm/clipvault-video-downloader" alt="ClipVault योगदानकर्ता"></a>
 
 ### स्टार हिस्ट्री
 

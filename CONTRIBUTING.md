@@ -5,16 +5,16 @@ Thanks for helping make ClipVault the best free video downloader! 💙
 ## Ways to help
 
 - ⭐ **Star the repo** and share it — it's the easiest way to help others find ClipVault.
-- 🐛 **Report bugs** with the [bug report form](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/issues/new?template=bug_report.yml). Include the link that fails (if it's public), your OS and the log from *Settings → Diagnostics → Copy log*.
-- 💡 **Suggest features** with the [feature request form](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/issues/new?template=feature_request.yml).
+- 🐛 **Report bugs** with the [bug report form](https://github.com/quakeraikagearm/clipvault-video-downloader/issues/new?template=bug_report.yml). Include the link that fails (if it's public), your OS and the log from *Settings → Diagnostics → Copy log*.
+- 💡 **Suggest features** with the [feature request form](https://github.com/quakeraikagearm/clipvault-video-downloader/issues/new?template=feature_request.yml).
 - 🌍 **Translate** the app — strings live in `src/locales/*.json`.
-- 🧑‍💻 **Send a pull request** — look for [`good first issue`](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/labels/good%20first%20issue).
+- 🧑‍💻 **Send a pull request** — look for [`good first issue`](https://github.com/quakeraikagearm/clipvault-video-downloader/labels/good%20first%20issue).
 
 ## Development setup
 
 ```bash
 # prerequisites: Node.js 20+, pnpm 9+, Rust stable, platform build tools for Tauri 2
-git clone https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader.git
+git clone https://github.com/quakeraikagearm/clipvault-video-downloader.git
 cd clipvault
 pnpm install
 pnpm tauri dev

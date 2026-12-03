@@ -24,5 +24,5 @@ First public release of ClipVault — the free, open-source video downloader.
 - Built-in **converter**.
 - Installers for Windows (exe, portable, winget, Scoop, Chocolatey), macOS (dmg, Homebrew) and Linux (AppImage, deb, rpm, Flatpak, AUR).
 
-[Unreleased]: https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/compare/v1.0.0...HEAD
-[1.0.0]: https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/tag/v1.0.0
+[Unreleased]: https://github.com/quakeraikagearm/clipvault-video-downloader/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/quakeraikagearm/clipvault-video-downloader/releases/tag/v1.0.0

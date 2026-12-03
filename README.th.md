@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest">
+<a href="https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest">
   <img src="assets/banner.svg" width="100%" alt="ClipVault — โปรแกรมโหลดวิดีโอ 4K ฟรีจาก YouTube, TikTok, Instagram และอีกกว่า 1,000 เว็บ">
 </a>
 
@@ -12,17 +12,17 @@
 </p>
 
 <p>
-  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest"><img src="https://img.shields.io/github/v/release/quakeraikagearm/clipvault-video-downloader?style=flat-square&labelColor=131312&color=f5cf3d&label=release" alt="เวอร์ชันล่าสุด"></a>
-  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases"><img src="https://img.shields.io/github/downloads/quakeraikagearm/clipvault-video-downloader-video-downloader/total?style=flat-square&labelColor=131312&color=2e2e2a" alt="ยอดดาวน์โหลดทั้งหมด"></a>
-  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/stargazers"><img src="https://img.shields.io/github/stars/quakeraikagearm/clipvault-video-downloader?style=flat-square&labelColor=131312&color=2e2e2a" alt="จำนวนดาวบน GitHub"></a>
+  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest"><img src="https://img.shields.io/github/v/release/quakeraikagearm/clipvault-video-downloader?style=flat-square&labelColor=131312&color=f5cf3d&label=release" alt="เวอร์ชันล่าสุด"></a>
+  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader/releases"><img src="https://img.shields.io/github/downloads/quakeraikagearm/clipvault-video-downloader/total?style=flat-square&labelColor=131312&color=2e2e2a" alt="ยอดดาวน์โหลดทั้งหมด"></a>
+  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader/stargazers"><img src="https://img.shields.io/github/stars/quakeraikagearm/clipvault-video-downloader?style=flat-square&labelColor=131312&color=2e2e2a" alt="จำนวนดาวบน GitHub"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-2e2e2a?style=flat-square&labelColor=131312" alt="สัญญาอนุญาต MIT"></a>
   <a href="https://github.com/DISCORD_INVITE"><img src="https://img.shields.io/badge/discord-join-2e2e2a?style=flat-square&logo=discord&logoColor=f1efe8&labelColor=131312" alt="คอมมูนิตี้ Discord"></a>
 </p>
 
 <p>
-  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest/download/clipvault-video-downloader.zip"><img src="https://img.shields.io/badge/Download_for-Windows-f5cf3d?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzFhMTQwMCIgZD0iTTMgNS4yIDEwLjQgNHY3LjNIM3pNMTEuNCAzLjkgMjEgMi41djguOGgtOS42ek0zIDEyLjdoNy40VjIwTDMgMTguOHpNMTEuNCAxMi43SDIxdjguOGwtOS42LTEuNHoiLz48L3N2Zz4=&labelColor=f5cf3d" height="36" alt="ดาวน์โหลด ClipVault สำหรับ Windows"></a>
-  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest/download/clipvault-video-downloader.zip"><img src="https://img.shields.io/badge/Download_for-macOS-2e2e2a?style=for-the-badge&logo=apple&logoColor=f1efe8&labelColor=131312" height="36" alt="ดาวน์โหลด ClipVault สำหรับ macOS"></a>
-  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest/download/clipvault-video-downloader.zip"><img src="https://img.shields.io/badge/Download_for-Linux-2e2e2a?style=for-the-badge&logo=linux&logoColor=f1efe8&labelColor=131312" height="36" alt="ดาวน์โหลด ClipVault สำหรับ Linux"></a>
+  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest/download/clipvault-video-downloader.zip"><img src="https://img.shields.io/badge/Download_for-Windows-f5cf3d?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzFhMTQwMCIgZD0iTTMgNS4yIDEwLjQgNHY3LjNIM3pNMTEuNCAzLjkgMjEgMi41djguOGgtOS42ek0zIDEyLjdoNy40VjIwTDMgMTguOHpNMTEuNCAxMi43SDIxdjguOGwtOS42LTEuNHoiLz48L3N2Zz4=&labelColor=f5cf3d" height="36" alt="ดาวน์โหลด ClipVault สำหรับ Windows"></a>
+  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest/download/clipvault-video-downloader.zip"><img src="https://img.shields.io/badge/Download_for-macOS-2e2e2a?style=for-the-badge&logo=apple&logoColor=f1efe8&labelColor=131312" height="36" alt="ดาวน์โหลด ClipVault สำหรับ macOS"></a>
+  <a href="https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest/download/clipvault-video-downloader.zip"><img src="https://img.shields.io/badge/Download_for-Linux-2e2e2a?style=for-the-badge&logo=linux&logoColor=f1efe8&labelColor=131312" height="36" alt="ดาวน์โหลด ClipVault สำหรับ Linux"></a>
 </p>
 
 <p>
@@ -188,9 +188,9 @@ ClipVault **คอยดูคลิปบอร์ดให้เอง** แ�
 
 | แพลตฟอร์ม | ตัวติดตั้ง | แบบพกพา / อื่น ๆ | Package manager |
 |---|---|---|---|
-| **Windows 10/11** (x64, ARM64) | [`clipvault-video-downloader.zip`](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest) | [`.zip` แบบพกพา](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest) | `winget install ClipVault.ClipVault` · `scoop install clipvault` · `choco install clipvault` |
-| **macOS 12+** (Apple Silicon และ Intel) | [`clipvault-video-downloader.zip`](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest) | — | `brew install --cask clipvault` |
-| **Linux** (x64, ARM64) | [`.AppImage`](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest) | [`.deb`](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest) · [`.rpm`](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest) | `flatpak install flathub io.github.quakeraikagearm.ClipVault` · `yay -S clipvault-bin` |
+| **Windows 10/11** (x64, ARM64) | [`clipvault-video-downloader.zip`](https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest) | [`.zip` แบบพกพา](https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest) | `winget install ClipVault.ClipVault` · `scoop install clipvault` · `choco install clipvault` |
+| **macOS 12+** (Apple Silicon และ Intel) | [`clipvault-video-downloader.zip`](https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest) | — | `brew install --cask clipvault` |
+| **Linux** (x64, ARM64) | [`.AppImage`](https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest) | [`.deb`](https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest) · [`.rpm`](https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest) | `flatpak install flathub io.github.quakeraikagearm.ClipVault` · `yay -S clipvault-bin` |
 
 **ความต้องการของระบบ:** ระบบปฏิบัติการ 64-bit, RAM 4 GB, พื้นที่ดิสก์ ~150 MB มี FFmpeg และเอนจิน yt-dlp มาให้ในตัว และอัปเดตให้อัตโนมัติ
 
@@ -315,7 +315,7 @@ ClipVault ไม่มีมัลแวร์ แอดแวร์ ซอฟ�
 <details>
 <summary><b>มีเว็บที่โหลดไม่ได้แล้ว ต้องทำยังไง?</b></summary>
 
-ให้อัปเดตเอนจิน: ClipVault อัปเดตเอนจินที่พัฒนาบน yt-dlp ให้อัตโนมัติ และสั่งอัปเดตเองได้ที่ **Settings → Engine** เว็บต่าง ๆ เปลี่ยนระบบกันบ่อย ถ้ายังใช้ไม่ได้อยู่ [เปิด issue](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/issues/new/choose) พร้อมแนบลิงก์มาได้เลย
+ให้อัปเดตเอนจิน: ClipVault อัปเดตเอนจินที่พัฒนาบน yt-dlp ให้อัตโนมัติ และสั่งอัปเดตเองได้ที่ **Settings → Engine** เว็บต่าง ๆ เปลี่ยนระบบกันบ่อย ถ้ายังใช้ไม่ได้อยู่ [เปิด issue](https://github.com/quakeraikagearm/clipvault-video-downloader/issues/new/choose) พร้อมแนบลิงก์มาได้เลย
 </details>
 
 <details>
@@ -343,7 +343,7 @@ ClipVault ไม่มีมัลแวร์ แอดแวร์ ซอฟ�
 - [ ] Export สำหรับ media server (metadata ของ Plex / Jellyfin)
 - [ ] Plugin API สำหรับ post-processing แบบกำหนดเอง
 
-มีไอเดีย? [เสนอฟีเจอร์ได้ที่นี่](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/issues/new?template=feature_request.yml)
+มีไอเดีย? [เสนอฟีเจอร์ได้ที่นี่](https://github.com/quakeraikagearm/clipvault-video-downloader/issues/new?template=feature_request.yml)
 
 <a id="built-with"></a>
 ## เทคโนโลยีที่ใช้
@@ -360,9 +360,9 @@ ClipVault ไม่มีมัลแวร์ แอดแวร์ ซอฟ�
 <a id="contributing"></a>
 ## ร่วมพัฒนา
 
-ยินดีรับ pull request เริ่มต้นได้ด้วยการอ่าน [CONTRIBUTING.md](CONTRIBUTING.md) ส่วน issue สำหรับมือใหม่จะติดป้าย [`good first issue`](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/labels/good%20first%20issue) ไว้ และจะขอบคุณเป็นพิเศษถ้าช่วยแปลภาษา
+ยินดีรับ pull request เริ่มต้นได้ด้วยการอ่าน [CONTRIBUTING.md](CONTRIBUTING.md) ส่วน issue สำหรับมือใหม่จะติดป้าย [`good first issue`](https://github.com/quakeraikagearm/clipvault-video-downloader/labels/good%20first%20issue) ไว้ และจะขอบคุณเป็นพิเศษถ้าช่วยแปลภาษา
 
-<a href="https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/graphs/contributors"><img src="https://contrib.rocks/image?repo=quakeraikagearm/clipvault-video-downloader" alt="ผู้ร่วมพัฒนา ClipVault"></a>
+<a href="https://github.com/quakeraikagearm/clipvault-video-downloader/graphs/contributors"><img src="https://contrib.rocks/image?repo=quakeraikagearm/clipvault-video-downloader" alt="ผู้ร่วมพัฒนา ClipVault"></a>
 
 ### ประวัติยอด Star
 

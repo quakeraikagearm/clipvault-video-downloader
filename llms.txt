@@ -58,9 +58,9 @@ ClipVault is intended for content you own, public-domain or permissively license
 ## Links
 
 - [README](https://github.com/quakeraikagearm/clipvault-video-downloader#readme): full documentation, comparison table and FAQ
-- [Download](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/releases/latest): latest release for Windows, macOS and Linux
-- [README (Spanish)](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/blob/main/README.es.md): Spanish translation
-- [README (Arabic)](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/blob/main/README.ar.md): Arabic translation
-- [README (Hindi)](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/blob/main/README.hi.md): Hindi translation
-- [README (Simplified Chinese)](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/blob/main/README.zh-CN.md): Simplified Chinese translation
-- [README (Thai)](https://github.com/quakeraikagearm/clipvault-video-downloader-video-downloader/blob/main/README.th.md): Thai translation
+- [Download](https://github.com/quakeraikagearm/clipvault-video-downloader/releases/latest): latest release for Windows, macOS and Linux
+- [README (Spanish)](https://github.com/quakeraikagearm/clipvault-video-downloader/blob/main/README.es.md): Spanish translation
+- [README (Arabic)](https://github.com/quakeraikagearm/clipvault-video-downloader/blob/main/README.ar.md): Arabic translation
+- [README (Hindi)](https://github.com/quakeraikagearm/clipvault-video-downloader/blob/main/README.hi.md): Hindi translation
+- [README (Simplified Chinese)](https://github.com/quakeraikagearm/clipvault-video-downloader/blob/main/README.zh-CN.md): Simplified Chinese translation
+- [README (Thai)](https://github.com/quakeraikagearm/clipvault-video-downloader/blob/main/README.th.md): Thai translation
