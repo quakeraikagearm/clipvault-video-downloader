@@ -5,6 +5,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## 1.1.0 — 05 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Playlist queue keeps manual reorder after a resume
+- MP3 cover art fetches for private videos with your login
+
 ## [1.0.0] — 2026-11-25
 
 First public release of ClipVault — the free, open-source video downloader.

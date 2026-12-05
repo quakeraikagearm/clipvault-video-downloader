@@ -54,7 +54,7 @@ ClipVault is a free, open-source video downloader for Windows, macOS and Linux t
 | Works offline / data | Runs on your PC; no ads, no bundled software, no account, no telemetry |
 | Main features | 8K / 4K / HDR / 60 fps · TikTok without watermark · YouTube to MP3 with cover art · playlists &amp; channels · Smart Trim · subtitles |
 | Alternative to | 4K Video Downloader, YTD, ClipGrab, JDownloader, SnapTik / SaveFrom |
-| Version | 1.0.0 |
+| Version | 1.1.0 |
 
 
 ## Contents
@@ -188,7 +188,7 @@ Convert local files between MP4, MKV, WEBM, MOV, GIF, MP3 and more without extra
 **System requirements:** 64-bit OS, 4 GB RAM, ~150 MB disk. FFmpeg and the yt-dlp engine are bundled and update automatically.
 
 > [!TIP]
-> Releases are built by GitHub Actions from this repository and ship with SHA-256 checksums. Verify with `certutil -hashfile ClipVault-Setup-1.0.0-x64.exe SHA256` (Windows) or `shasum -a 256` (macOS/Linux).
+> Releases are built by GitHub Actions from this repository and ship with SHA-256 checksums. Verify with `certutil -hashfile ClipVault-Setup-1.1.0-x64.exe SHA256` (Windows) or `shasum -a 256` (macOS/Linux).
 
 ## Quick start
 
